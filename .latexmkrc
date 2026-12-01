@@ -1,2 +1,3 @@
-$pdflatex = "pdflatex -shell-escape %O %S && ln -sf %D %R.pdf";
-$out_dir = "out";
+$pdflatex = "pdflatex -shell-escape %O -synctex=0 %S";
+$pdf_mode = 1;
+$aux_dir = "aux";
